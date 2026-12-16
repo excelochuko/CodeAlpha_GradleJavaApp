@@ -159,6 +159,9 @@ The workflow runs on pushes and pull requests targeting `main` or `master`, and 
 The first GitHub Actions workflow completed successfully.
 
 [View Successful GitHub Actions Run](https://github.com/excelochuko/CodeAlpha_GradleJavaApp/actions/runs/43426634844)
+## Application Screenshot
+
+![Java Task Manager running in terminal](java-task-manager-screenshot.png)
 
 ## Build Output
 
