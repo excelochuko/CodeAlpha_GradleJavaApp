@@ -76,18 +76,26 @@ java -version
 
 ## Build the Application
 
+## Build the Application
+
 On Linux or macOS:
 
-```bash
-chmod +x gradlew
-./gradlew clean build
-```
+    chmod +x gradlew
+    ./gradlew clean build
 
 On Windows:
 
-```powershell
-.\gradlew.bat clean build
-```
+    .\gradlew.bat clean build
+
+## Run the Application
+
+On Linux or macOS:
+
+    ./gradlew :app:run
+
+On Windows:
+
+    .\gradlew.bat :app:run
 
 ## Run the Application
 
