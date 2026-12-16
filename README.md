@@ -1,4 +1,6 @@
-# Java Task Manager – Gradle Build Automation
+[![Gradle Java CI/CD](https://github.com/excelochuko/CodeAlpha_GradleJavaApp/actions/workflows/gradle-ci.yml/badge.svg)](https://github.com/excelochuko/CodeAlpha_GradleJavaApp/actions/workflows/gradle-ci.yml)
+
+# Java Task Manager – Gradle Build Automation# Java Task Manager – Gradle Build Automation
 
 A simple interactive Java command-line Task Manager built with **Java 21** and **Gradle**. This project demonstrates Java application development, dependency management, unit testing, and automated CI using GitHub Actions.
 
